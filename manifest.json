@@ -1,0 +1,17 @@
+{
+  "name": "EduPredict AI",
+  "short_name": "EduPredict",
+  "description": "Student Academic Performance Analysis",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#10152B",
+  "theme_color": "#392B78",
+  "icons": [
+    {
+      "src": "app_icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
